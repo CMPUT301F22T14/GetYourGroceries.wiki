@@ -1,4 +1,4 @@
-# Team Meeting 2
+# Team Meeting 1
 ### Attendence:
 - Jack
 - Kush
@@ -25,7 +25,7 @@
 ***
 
 
-# Team Meeting 1
+# Team Meeting 2
 ### Attendence:
 - Jack
 - Kush
