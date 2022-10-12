@@ -20,3 +20,31 @@
 
 ### Contribtions
 - All work was done together in collaboration
+
+
+***
+
+
+# Team Meeting 1
+### Attendence:
+- Jack
+- Kush
+- Rupin
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- Assign members to tasks
+- Risk level for user story
+- UI mockups
+
+### What To Do For Next Week
+- Start UML diagram
+- Start developing the app
+
+### Contribtions
+- Jack: 
+    - Completed all Ingredient, Recipies, Meal Plan, Shopping List list views.
+    - Added user stories to github project page
+-  
