@@ -47,4 +47,7 @@
 - Jack: 
     - Completed all Ingredient, Recipies, Meal Plan, Shopping List list views.
     - Added user stories to github project page
--  
+-  Ryder.C
+   - Completed Add and Edit Ingredient views
+   - Inputted risk levels into Github.
+
