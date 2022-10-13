@@ -50,4 +50,6 @@
 -  Ryder.C
    - Completed Add and Edit Ingredient views
    - Inputted risk levels into Github.
+- Rupin
+   - Completed Add and Edit Meal Plans
 
