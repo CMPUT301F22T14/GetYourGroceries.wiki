@@ -41,7 +41,7 @@
 
 ### What To Do For Next Week
 - Start UML diagram
-- Start developing the app
+- Start developing home page
 
 ### Contribtions
 - Jack: 
