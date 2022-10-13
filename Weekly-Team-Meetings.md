@@ -41,16 +41,16 @@
 
 ### What To Do For Next Week
 - Start UML diagram
-- Start developing home page
+- Start developing the app
 
-### Contribtions
+### Contributions
 - Jack: 
-    - Completed all Ingredient, Recipies, Meal Plan, Shopping List list views.
-    - Added user stories to github project page
-    - Add CRC cards into github wiki
+    - Completed all Ingredients, Recipes, Meal Plan, and Shopping List list views.
+    - Added user stories to the GitHub project page
 -  Ryder.C
-   - Completed Add and Edit Ingredient views
-   - Inputted risk levels into Github.
+    - Completed Add and Edit Ingredient views
+    - Inputted risk levels into Github.
 - Rupin
-   - Completed Add and Edit Meal Plans
-
+    - Completed Add and Edit Meal Plans
+- Kush
+    - Completed the home screen and home screen (button pressed) mockups.
