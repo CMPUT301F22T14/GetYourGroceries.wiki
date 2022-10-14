@@ -47,13 +47,19 @@
 - Jack: 
     - Completed all Ingredients, Recipes, Meal Plan, and Shopping List list views.
     - Added user stories to the GitHub project page
+    - Added story board illustrations to FIGMA views
+
 -  Ryder.C
     - Completed Add and Edit Ingredient views
     - Inputted risk levels into Github.
+    - Added story board illustrations to FIGMA views
 - Rupin
     - Completed Add and Edit Meal Plans
+   - Added story board illustrations to FIGMA views
 - Kush
     - Completed the home screen and home screen (button pressed) mockups.
+    - Added story board illustrations to FIGMA views
 - Ali
     - Updated CRC card with some new responsibilities
     - Created Add/Edit/View recipe page mockups
+   - Added story board illustrations to FIGMA views
