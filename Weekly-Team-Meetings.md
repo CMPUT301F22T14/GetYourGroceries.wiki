@@ -54,3 +54,6 @@
     - Completed Add and Edit Meal Plans
 - Kush
     - Completed the home screen and home screen (button pressed) mockups.
+- Ali
+    - Updated CRC card with some new responsibilities
+    - Created Add/Edit/View recipe page mockups
