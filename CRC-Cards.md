@@ -120,6 +120,26 @@
 
 ---
 
+## Classname: **EditMealsActivity**
+### Responsibilities: 
+- Makes attributes of selected Meal editable
+- option to delete meal
+
+### Collaborators:
+- HomeScreenActivity
+- Meal
+
+---
+
+## Classname: **AddMealActivity**
+### Responsibilities: 
+- display fields of attributes needed for new recipe
+
+### Collaborators:
+- HomeScreenActivity
+- Meal
+---
+
 ## Classname: **ShoppingListActivity**
 ### Responsibilities: 
 - List all shopping list ingredients and their information
@@ -127,3 +147,57 @@
 
 ### Collaborators:
 - HomeScreenActivity
+
+---
+
+## Classname: **ViewRecipeActivity**
+### Responsibilities: 
+- List all of the selected recipes attributes
+- Provide an option to edit the recipe
+
+### Collaborators:
+- ListRecipeActivity
+- Recipe
+
+---
+
+## Classname: **AddRecipeActivity**
+### Responsibilities: 
+- allow input for all attributes of a new recipe
+
+### Collaborators:
+- ListRecipeActivity
+- Recipe
+
+---
+
+## Classname: **EditRecipeActivity**
+### Responsibilities: 
+- allow all attributes of a selected recipe to be editable
+- allow option to delete recipe
+
+### Collaborators:
+- ListRecipeActivity
+- Recipe
+
+---
+
+## Classname: **EditIngredientActivity**
+### Responsibilities: 
+- Option to edit all of the selected recipes attributes
+- Provide an option to delete the recipe
+
+### Collaborators:
+- ListIngedientsActivity
+- Ingredient
+
+---
+
+## Classname: **AddIngredientActivity**
+### Responsibilities: 
+- Option to input all of a new recipes attributes
+- Provide an option to delete the recipe
+
+### Collaborators:
+- ListIngedientsActivity
+- Ingredient
