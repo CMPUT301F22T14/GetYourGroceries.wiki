@@ -86,7 +86,7 @@
 - Jack: 
     - UML: Ingredient, Planned Ingredient, Stored Ingredient
     - PR: Reviewed and merged [PR #32](https://github.com/CMPUT301F22T14/GetYourGroceries/pull/31)
--  Ryder.C
+- Ryder.C
     - 
 - Rupin
     - 
