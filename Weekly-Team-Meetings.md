@@ -63,3 +63,33 @@
     - Updated CRC card with some new responsibilities
     - Created Add/Edit/View recipe page mockups
    - Added story board illustrations to FIGMA views
+
+***
+
+# Team Meeting 3
+### Attendence:
+- Jack
+- Kush
+- Rupin
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- Start UML File
+- Main Activity
+
+### What To Do For Next Week
+- 
+
+### Contributions
+- Jack: 
+    - UML: Ingredient, Planned Ingredient, Stored Ingredient
+-  Ryder.C
+    - 
+- Rupin
+    - 
+- Kush
+    - 
+- Ali
+    - 
