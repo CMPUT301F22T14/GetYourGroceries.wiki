@@ -5,3 +5,5 @@ Team:
 - Ryder Catonio (rcatonio)
 - Rupin Bapuji (rupin)
 - Ali Muneer (amuneer)
+- Kush Padalia (padalia)
+- Mira Patel (mpatel2)
