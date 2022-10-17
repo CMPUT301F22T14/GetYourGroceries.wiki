@@ -33,7 +33,16 @@
 ### Collaborators:
 - PlannedIngredient
 
+
 ---
+## Classname: **RecipeStorage**
+### Responsibilities:
+- Contains an array list of Recipes
+
+## Collaborators:
+- Recipe
+---
+
 
 ## Classname: **ShoppingList**
 ### Responsibilities:
