@@ -96,3 +96,5 @@
     - 
 - Mira:
     - UML: IngredientStorage
+    - CRC Cards: created a MealPlanStorage and RecipeStorage
+
