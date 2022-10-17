@@ -10,6 +10,13 @@
 - Recipe
 
 ---
+## Classname: **MealPlanStorage**
+### Responsibilities:
+- Contains an array list of MealPlans
+
+## Collaborators:
+- MealPlan
+---
 
 ## Classname: **Recipe**
 ### Responsibilities:
