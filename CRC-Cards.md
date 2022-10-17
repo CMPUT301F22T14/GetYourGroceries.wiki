@@ -13,6 +13,7 @@
 ## Classname: **MealPlanStorage**
 ### Responsibilities:
 - Contains an array list of MealPlans
+- add/edit meal plan
 
 ## Collaborators:
 - MealPlan
@@ -38,6 +39,7 @@
 ## Classname: **RecipeStorage**
 ### Responsibilities:
 - Contains an array list of Recipes
+- add/edit recipe
 
 ## Collaborators:
 - Recipe
