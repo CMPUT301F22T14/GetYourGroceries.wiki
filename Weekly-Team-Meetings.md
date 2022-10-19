@@ -81,6 +81,7 @@
 
 ### What To Do For Next Week
 - Add comments of behaviour to UML diagram
+- Create firebase database and connect to app
 
 ### Contributions
 - Jack: 
