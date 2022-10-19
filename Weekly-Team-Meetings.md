@@ -89,11 +89,11 @@
 - Ryder:
     - 
 - Rupin:
-    - 
+    - UML: MealPlan, MealPlanStorage, RecipeStorage
 - Kush:
     - 
 - Ali:
-    - 
+    - Created Home page, bottom navigation bar, and page fragments (PR #31)
 - Mira:
     - UML: IngredientStorage
     - CRC Cards: created a MealPlanStorage and RecipeStorage
