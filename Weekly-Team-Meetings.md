@@ -80,7 +80,7 @@
 - Main Activity
 
 ### What To Do For Next Week
-- 
+- Add comments of behaviour to UML diagram
 
 ### Contributions
 - Jack: 
