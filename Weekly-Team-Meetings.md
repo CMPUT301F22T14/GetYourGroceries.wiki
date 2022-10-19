@@ -76,7 +76,7 @@
 - Mira
 
 ### What We Did This Week
-- Start UML File
+- Start UML Diagram
 - Main Activity
 
 ### What To Do For Next Week
