@@ -99,3 +99,35 @@
     - UML: IngredientStorage
     - CRC Cards: created a MealPlanStorage and RecipeStorage
 
+***
+
+# Team Meeting 4
+### Attendence:
+- Jack
+- Kush
+- Rupin
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- 
+### What To Do For Next Week
+- 
+
+### Contributions
+- Jack: 
+    - Code: Created Recipe and Ingredient Database classes
+    - UML: Added Recipe and Ingredient Database classes
+- Ryder:
+    - 
+- Rupin:
+    - 
+- Kush:
+    - 
+- Ali:
+    - 
+- Mira:
+    - 
+ 
+
