@@ -113,7 +113,10 @@
 ### What We Did This Week
 - 
 ### What To Do For Next Week
-- 
+- Complete basic user stories surrounding ingredients and recipes.
+- Update the UML diagram.
+- Update the CRC cards.
+- Add unit and intent testing for the completed user stories.
 
 ### Contributions
 - Jack: 
@@ -124,7 +127,8 @@
 - Rupin:
     - 
 - Kush:
-    - 
+    - Implemented functionality to add ingredients.
+    - Helped implement functionality to view the list of ingredients.
 - Ali:
     - 
 - Mira:
