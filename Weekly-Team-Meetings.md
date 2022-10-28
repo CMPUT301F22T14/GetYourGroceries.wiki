@@ -120,10 +120,10 @@
 
 ### Contributions
 - Jack: 
-    - Code: Co-created Recipe and Ingredient Database classes
+    - Code: Co-created Recipe and Ingredient Database classes 
     - UML: Added Recipe and Ingredient Database classes
 - Ryder:
-    - Set up firebase
+    - Co-created/set up firebase 
 - Rupin:
     - 
 - Kush:
