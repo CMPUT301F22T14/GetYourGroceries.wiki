@@ -111,7 +111,10 @@
 - Mira
 
 ### What We Did This Week
-- 
+- Started Database classses
+- Implemented add ingredients
+- Implemented ingredient and recipe list views
+
 ### What To Do For Next Week
 - Complete basic user stories surrounding ingredients and recipes.
 - Update the UML diagram.
@@ -122,6 +125,7 @@
 - Jack: 
     - Code: Co-created Recipe and Ingredient Database classes 
     - UML: Added Recipe and Ingredient Database classes
+    - CI/CD: Setup github actions
 - Ryder:
     - Co-created/set up firebase 
 - Rupin:
