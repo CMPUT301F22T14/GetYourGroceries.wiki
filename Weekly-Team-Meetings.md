@@ -138,4 +138,34 @@
 - Mira:
     - 
  
+***
+
+# Team Meeting 5
+### Attendence:
+- Jack
+- Kush
+- Rupin
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- 
+
+### What To Do For Next Week
+- 
+
+### Contributions
+- Jack: 
+    - Addressed feedback issues from project part 2
+- Ryder:
+    - 
+- Rupin:
+    - 
+- Kush:
+    - 
+- Ali:
+    - 
+- Mira:
+    - 
 
