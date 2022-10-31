@@ -158,6 +158,7 @@
 ### Contributions
 - Jack: 
     - Addressed feedback issues from project part 2
+    - Implemented shopping list class and unit tests
 - Ryder:
     - 
 - Rupin:
