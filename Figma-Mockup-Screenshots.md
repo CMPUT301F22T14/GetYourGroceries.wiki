@@ -11,7 +11,7 @@ https://www.figma.com/file/ytVfophffJsfFzSKEJYHhN/Wireframe?node-id=0%3A1
 
 ---
 
-## Recipies List
+## Recipes List
 <img width="970" alt="Screen Shot 2022-10-14 at 10 08 53 AM" src="https://user-images.githubusercontent.com/62918090/195892134-68f79dbe-da2c-44ef-9d1f-5a79d5faef61.png">
 
 
