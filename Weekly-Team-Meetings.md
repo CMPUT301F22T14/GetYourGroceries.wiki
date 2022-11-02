@@ -134,7 +134,9 @@
     - Implemented functionality to add ingredients.
     - Helped implement functionality to view the list of ingredients.
 - Ali:
-    - 
+    - Ingredient List Fragment creation
+    - updating UML with changes
+    - Ingredient List Adapter for Listview
 - Mira:
     - 
  
@@ -174,7 +176,10 @@
     - Implemented deleting ingredients.
     - Fixed calendar bug.
 - Ali:
-    - 
+    - Edit Ingredient functionality
+    - Updating UML as changes are made
+    - general bug fixes
+    - Added missing unit price from ingredient view
 - Mira:
     - 
 
