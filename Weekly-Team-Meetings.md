@@ -138,7 +138,7 @@
     - updating UML with changes
     - Ingredient List Adapter for Listview
 - Mira:
-    - 
+    - XML for View Recipe
  
 ***
 
@@ -189,5 +189,7 @@
     - general bug fixes
     - Added missing unit price from ingredient view
 - Mira:
-    - 
+    - Delete Recipe
+    - Update the database for deleting recipe
+
 
