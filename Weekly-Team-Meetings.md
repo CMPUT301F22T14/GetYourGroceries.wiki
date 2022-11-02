@@ -158,7 +158,7 @@
 ### Contributions
 - Jack: 
     - Addressed feedback issues from project part 2
-    - Implemented shopping list class and unit tests
+    - Implemented shopping list class and unit tests, and Ingredient/StoredIngredient unit tests
     - Implemented ingredient UI tests
     - Update shopplist on UML
 - Ryder:
