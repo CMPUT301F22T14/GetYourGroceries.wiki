@@ -167,6 +167,7 @@
     - Refactored code base.
     - Added comments to all methods and wherever needed.
     - Implemented deleting ingredients.
+    - Fixed calendar bug.
 - Ali:
     - 
 - Mira:
