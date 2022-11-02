@@ -152,10 +152,18 @@
 - Mira
 
 ### What We Did This Week
-- 
+- Complete ingredient functionality.
+- Intent testing and unit testing for ingredients.
+- Recipe list and deleting recipes.
+- Updated UML diagram.
 
 ### What To Do For Next Week
-- 
+- Complete IngredientStorage testing.
+- Complete recipe functionality.
+- Complete recipe testing.
+- Update UML.
+- Update the storyboard.
+- Update the CRC cards.
 
 ### Contributions
 - Jack: 
