@@ -162,7 +162,10 @@
     - Implemented ingredient UI tests
     - Update shopplist on UML
 - Ryder:
-    - 
+    - Created XML elements for sorting ingredient
+    -Implemented sorting logic for Ingredient
+     - Created XML elements for sorting recipes
+    -Implemented sorting logic for recipes
 - Rupin:
     - 
 - Kush:
