@@ -1,8 +1,51 @@
+## Class Name: **IngredientStorageAdapter**
+### Responsibilities:
+- Allow ingredients to be viewed in a list.
+
+### Collaborators:
+- StoredIngredient
+
+---
+## Class Name: **RecipeAdapter**
+### Responsibilities:
+- Allow recipes to be viewed in a list.
+
+### Collaborators:
+- Recipe
+
+---
+## Class Name: **IngredientDB**
+### Responsibilities:
+- Initialize the firebase instance.
+- Initialize the ingredient collection.
+- Listen for changes in the data.
+- Add ingredients to the database.
+- Update existing ingredients in the database.
+- Delete ingredients from the database.
+
+### Collaborators:
+- Ingredient
+- StoredIngredient
+
+---
+## Class Name: **RecipeDB**
+### Responsibilities:
+- Initialize the firebase instance.
+- Initialize the recipe collection.
+- Listen for changes in the data.
+- Add recipes to the database.
+- Update existing recipes in the database.
+- Delete recipes from the database.
+
+### Collaborators:
+- Recipe
+
+---
 ## Classname: **MealPlan**
 ### Responsibilities:
 - Add Recipe
 - Delete Recipe
-- List Recipies
+- List Recipes
 - Edit Recipe
 - Scale Recipe
 
