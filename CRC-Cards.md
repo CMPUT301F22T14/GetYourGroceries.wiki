@@ -4,6 +4,7 @@
 
 ### Collaborators:
 - StoredIngredient
+- IngredientStorage
 
 ---
 ## Class Name: **RecipeAdapter**
@@ -41,224 +42,186 @@
 - Recipe
 
 ---
-## Classname: **MealPlan**
+## Class Name: **Ingredient**
 ### Responsibilities:
-- Add Recipe
-- Delete Recipe
-- List Recipes
-- Edit Recipe
-- Scale Recipe
+- Model an ingredient.
+- Have an associated description, cost, amount, and category.
+
+### Collaborators:
+- StoredIngredient
+- IngredientDB
+
+---
+## Class Name: **IngredientStorage**
+### Responsibilities:
+- Create an object to represent a list of stored ingredients.
+
+### Collaborators:
+- StoredIngredient
+- IngredientStorageAdapter
+
+---
+## Class Name: **StoredIngredient**
+### Responsibilities:
+- Represent a stored ingredient.
+- Have an associated location and best-before date.
+
+### Collaborators:
+- Ingredient
+- IngredientStorage
+- IngredientStorageAdapter
+
+---
+## Class Name: **Recipe**
+### Responsibilities:
+- Represent a recipe.
+- Have an associated name, preparation time, servings, category, comment, and photo.
+- Contain a list of ingredients needed.
+- Add, update, or delete ingredients.
+
+### Collaborators:
+- Ingredients
+- RecipeDB
+
+---
+## Class Name: **ShoppingList**
+### Responsibilities:
+- Contain a list of ingredients to buy.
+- Add, update, or delete ingredients.
+- Add ingredients from recipes.
+
+### Collaborators:
+- Ingredients
+- StoredIngredients
+- Recipe
+
+---
+## Class Name: **MealPlan**
+### Responsibilities:
+- Represent a schedule of meals.
+- Add, update, and delete recipes from the meal plan.
+- Show the meal plan by day or week.
 
 ### Collaborators:
 - Recipe
 
 ---
-## Classname: **MealPlanStorage**
+## Class Name: **HomeScreenFragment**
 ### Responsibilities:
-- Contains an array list of MealPlans
-- add/edit meal plan
+- Create the view for the home screen.
+- Show at-a-glance information.
+- Allow quick-add options for ingredients, recipes, shopping lists, and meal plans.
 
-## Collaborators:
+### Collaborators:
+- Ingredient
+- Recipe
+- Stored Ingredient
+- ShoppingList
 - MealPlan
----
 
-## Classname: **Recipe**
+---
+## Class Name: **IngredientChangeHandlerFragment**
 ### Responsibilities:
-- Title
-- Preparation Time
-- Number of Servings
-- Recipe Category
-- Comments
-- Photograph
-- Add Ingredient
-- Delete Ingredient
-- List Ingredients
+- Create the view to edit or add ingredients.
+- Allow users to insert relevant and necessary information.
+- Error checking for user input.
 
 ### Collaborators:
-- PlannedIngredient
-
-
----
-## Classname: **RecipeStorage**
-### Responsibilities:
-- Contains an array list of Recipes
-- add/edit recipe
-
-## Collaborators:
-- Recipe
----
-
-
-## Classname: **ShoppingList**
-### Responsibilities:
-- Add Ingredient
-- Remove Ingredient
-- Sort List(by description or category)
-- Mark shopping ingredient as picked up
-
-### Collaborators:
-- StoredIngredient
-- PlannedIngredient
-
----
-
-## Classname: **PlannedIngredient**
-### Responsibilities:
-- Add/Edit Description
-- Add/Edit Amount
-- Add/Edit Unit
-- Add/Edit Ingredient Category
-
-### Collaborators:
-- N/A
-
----
-
-## Classname: **StoredIngredient**
-### Responsibilities:
-- Add/Edit Location
-- Add/Edit Best Before Date
-
-### Collaborators:
-- Inherits from PlannedIngredient
-
----
-
-## Classname: **IngredientStorage**
-
-### Responsibilities: 
-- List all stored ingredients
-- Sort Storage(by description or best before or location or category)
-
-### Collaborators:
-- StoredIngredient
-
----
-
-## Classname: **HomeScreenActivity**
-### Responsibilities: 
-- Quick Add button
-- View summary of ingredient storage, recipes, meal plan, shopping list
-
-### Collaborators:
-- Add Activites for all
-- List View Activities for all
-
---- 
-
-## Classname: **ListIngredientsActivity**
-### Responsibilities: 
-- List all ingredients and their information
-- Click on ingredient to edit it
-- Click on add button to add new ingredient
-
-### Collaborators:
-- HomeScreenActivity
-
----
-
-## Classname: **ListRecipesActivity**
-### Responsibilities: 
-- List all recipes and their information
-- Click on recipe to view it
-- Click on edit button to edit it
-- Click on add button to add new recipe
-
-### Collaborators:
-- HomeScreenActivity
-
----
-
-## Classname: **ListMealsActivity**
-### Responsibilities: 
-- List all meals and their information
-- Click on meal to view it
-- Click on edit button to edit it
-- Click on add button to add new meal
-
-### Collaborators:
-- HomeScreenActivity
-
----
-
-## Classname: **EditMealsActivity**
-### Responsibilities: 
-- Makes attributes of selected Meal editable
-- option to delete meal
-
-### Collaborators:
-- HomeScreenActivity
-- Meal
-
----
-
-## Classname: **AddMealActivity**
-### Responsibilities: 
-- display fields of attributes needed for new recipe
-
-### Collaborators:
-- HomeScreenActivity
-- Meal
----
-
-## Classname: **ShoppingListActivity**
-### Responsibilities: 
-- List all shopping list ingredients and their information
-- Click on ingredient completion to "pick up" ingredient
-
-### Collaborators:
-- HomeScreenActivity
-
----
-
-## Classname: **ViewRecipeActivity**
-### Responsibilities: 
-- List all of the selected recipes attributes
-- Provide an option to edit the recipe
-
-### Collaborators:
-- ListRecipeActivity
-- Recipe
-
----
-
-## Classname: **AddRecipeActivity**
-### Responsibilities: 
-- allow input for all attributes of a new recipe
-
-### Collaborators:
-- ListRecipeActivity
-- Recipe
-
----
-
-## Classname: **EditRecipeActivity**
-### Responsibilities: 
-- allow all attributes of a selected recipe to be editable
-- allow option to delete recipe
-
-### Collaborators:
-- ListRecipeActivity
-- Recipe
-
----
-
-## Classname: **EditIngredientActivity**
-### Responsibilities: 
-- Option to edit all of the selected recipes attributes
-- Provide an option to delete the recipe
-
-### Collaborators:
-- ListIngedientsActivity
 - Ingredient
+- StoredIngredient
+- IngredientListFragment
+- IngredientDB
 
 ---
-
-## Classname: **AddIngredientActivity**
-### Responsibilities: 
-- Option to input all of a new recipes attributes
-- Provide an option to delete the recipe
+## Class Name: **IngredientListFragment**
+### Responsibilities:
+- Show the list of all ingredients.
+- Allow users to delete ingredients.
+- Have various sorting options for the list.
+- Allow users to add or edit ingredients.
 
 ### Collaborators:
-- ListIngedientsActivity
 - Ingredient
+- StoredIngredient
+- IngredientDB
+- IngredientChangeHandlerFragment
+
+---
+## Class Name: **MealPlansFragment**
+### Responsibilities:
+- Create the view for the meal plans screen.
+- Have different view options (daily, weekly).
+- Select and edit meal plans.
+- Delete meal plans.
+
+### Collaborators:
+- MealPlans
+- Recipes
+
+---
+## Class Name: **RecipeChangeHandlerFragment**
+### Responsibilities:
+- Create the view to edit and add recipes.
+- Allow users to insert relevant and necessary information.
+- Allow users to add and delete ingredients.
+- Error checking for user input.
+
+### Collaborators:
+- Recipe
+- Ingredient
+- StoredIngredient
+- RecipeDB
+- RecipeListFragment
+
+---
+## Class Name: **RecipeListFragment**
+### Responsibilities:
+- Show the list of all recipes.
+- Allow users to delete recipes.
+- Have various sorting options for the list.
+- Allow users to add or edit recipes.
+
+### Collaborators:
+- Recipe
+- RecipeDB
+- RecipeChangeHandlerFragment
+
+---
+## Class Name: **ShoppingListFragment**
+### Responsibilities:
+- Show the user's shopping list.
+- Allow users to delete ingredients.
+- Have various sorting options for the list.
+- Allow users to add ingredients.
+
+### Collaborators:
+- Ingredient
+- StoredIngredient
+- IngredientDB
+- IngredientChangeHandlerFragment
+- Recipe
+- RecipeDB
+
+---
+## Class Name: **MainActivity**
+### Responsibilities:
+- Initialize and start the app.
+- Add the navigation bar.
+- Start the home screen fragment.
+
+### Collaborators:
+- IngredientListFragment
+- HomeScreenFragment
+- RecipeListFragment
+- MealPlansFragment
+- ShoppingListFragment
+
+---
+## Class Name: **MyAppGlideModule**
+### Responsibilities:
+- Register FirebaseImageLoader to handle StorageReference.
+
+### Collaborators:
+- 
+
+---
