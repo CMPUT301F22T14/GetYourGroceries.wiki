@@ -168,9 +168,12 @@
 ### Contributions
 - Jack: 
     - Addressed feedback issues from project part 2
-    - Implemented shopping list class and unit tests, and Ingredient/StoredIngredient unit tests
-    - Implemented ingredient UI tests
-    - Update shopplist on UML
+    - Implemented shopping list class and unit tests
+    - Added Ingredient/StoredIngredient/Recipe unit tests
+    - Implemented ingredient UI tests(minus sort ingredients)
+    - Refactored RecipeStorage/RecibeDB classes
+    - Updated shopingList on UML
+    - Implmented Add/Edit/Delete ingredients from recipes
 - Ryder:
     - Created XML elements for sorting ingredient
     -Implemented sorting logic for Ingredient
