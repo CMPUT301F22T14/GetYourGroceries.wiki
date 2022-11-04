@@ -1,6 +1,33 @@
 ## Invite Link
 https://www.figma.com/file/ytVfophffJsfFzSKEJYHhN/Wireframe?node-id=0%3A1
+# Project Part 2
+## Home
+<img width="484" alt="Screenshot 2022-11-04 at 12 45 59 PM" src="https://user-images.githubusercontent.com/62918090/200052069-39cdb1f7-e627-4810-8946-abfdedb4d511.png">
 
+---
+
+## Ingredient Storage
+<img width="903" alt="Screenshot 2022-11-04 at 12 46 25 PM" src="https://user-images.githubusercontent.com/62918090/200052154-0a9b0f02-497c-49df-a1f0-8bba03abd438.png">
+
+---
+
+## Recipes List
+<img width="989" alt="Screenshot 2022-11-04 at 12 46 47 PM" src="https://user-images.githubusercontent.com/62918090/200052212-80a3a0a8-731b-466d-9054-c1830f6e04e3.png">
+
+
+---
+
+## Meal Plan
+<img width="952" alt="Screenshot 2022-11-04 at 12 47 18 PM" src="https://user-images.githubusercontent.com/62918090/200052321-53d10c9d-0619-4426-9b08-c89ff9660b5f.png">
+
+---
+
+## Shopping List
+<img width="411" alt="Screenshot 2022-11-04 at 12 47 28 PM" src="https://user-images.githubusercontent.com/62918090/200052368-26cd97de-cff7-4e9f-a672-04ac3e91686b.png">
+
+---
+
+# Project Part 2
 ## Home
 <img width="502" alt="Screen Shot 2022-10-14 at 10 02 55 AM" src="https://user-images.githubusercontent.com/62918090/195891049-c5258efc-3ea4-4f02-b788-5eb2adfe4c0b.png">
 
