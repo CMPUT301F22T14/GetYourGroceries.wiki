@@ -176,9 +176,9 @@
     - Implmented Add/Edit/Delete ingredients from recipes
 - Ryder:
     - Created XML elements for sorting ingredient
-    -Implemented sorting logic for Ingredient
-     - Created XML elements for sorting recipes
-    -Implemented sorting logic for recipes
+    - Implemented sorting logic for Ingredient
+    - Created XML elements for sorting recipes
+    - Implemented sorting logic for recipes
 - Rupin:
     - 
 - Kush:
