@@ -129,7 +129,7 @@
 - Ryder:
     - Co-created/set up firebase 
 - Rupin:
-    - 
+    - Implemented Recipe List fragment and Recipe adapter
 - Kush:
     - Implemented functionality to add ingredients.
     - Helped implement functionality to view the list of ingredients.
@@ -180,7 +180,8 @@
     - Created XML elements for sorting recipes
     - Implemented sorting logic for recipes
 - Rupin:
-    - 
+    - Implemented Add and Edit Recipe
+    - Worked on View Recipe 
 - Kush:
     - Refactored code base.
     - Added comments to all methods and wherever needed.
