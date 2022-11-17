@@ -209,7 +209,8 @@
 
 ### What We Did This Week
 - Shopping List View Page
-- 
+- Refactored the code base.
+- Project part three demonstration.
 
 ### What To Do For Next Week
 - Complete all user stories(second half for shopping list + meal plan)
