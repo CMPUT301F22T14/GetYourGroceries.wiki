@@ -196,4 +196,38 @@
     - Delete Recipe
     - Update the database for deleting recipe
 
+***
+
+# Team Meeting 5
+### Attendence:
+- Jack
+- Kush
+- Rupin(missing at work event)
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- Shopping List View Page
+- 
+
+### What To Do For Next Week
+- Complete all user stories(second half for shopping list + meal plan)
+- Refactor/create Singleton Classes
+- Design homepage
+- Refactor UI code to use material design
+
+### Contributions
+- Jack: 
+    - 
+- Ryder:
+    - 
+- Rupin:
+    - 
+- Kush:
+    - 
+- Ali:
+    - 
+- Mira:
+    - 
 
