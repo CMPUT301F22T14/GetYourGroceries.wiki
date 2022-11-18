@@ -220,7 +220,8 @@
 
 ### Contributions
 - Jack: 
-    - 
+    - Refactor Recipe Storage into Singleton Class
+    - Implement Meal Plan Storage and Meal Plan DB classes
 - Ryder:
     - 
 - Rupin:
