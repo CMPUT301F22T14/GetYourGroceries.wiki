@@ -222,6 +222,7 @@
 - Jack: 
     - Refactor Recipe Storage into Singleton Class
     - Implement Meal Plan Storage and Meal Plan DB classes
+    - Update Figma to be Material UI
 - Ryder:
     - 
 - Rupin:
@@ -233,3 +234,36 @@
 - Mira:
     - 
 
+***
+
+# Team Meeting 7
+### Attendence:
+- Jack
+- Kush
+- Rupin
+- Ali
+- Ryder
+- Mira
+
+### What We Did This Week
+- Refactored UI code to use material UI
+- Implemented Meal Plan add/list view
+- Home page started
+- Splash screen created
+
+### What To Do For Next Week
+- 
+
+### Contributions
+- Jack: 
+    - 
+- Ryder:
+    - 
+- Rupin:
+    - 
+- Kush:
+    - 
+- Ali:
+    - 
+- Mira:
+    - 
