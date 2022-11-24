@@ -1,3 +1,31 @@
+--
+## Class Name: **MealPlanDB**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+--
+
+--
+## Class Name: **MealIngredientStorageAdapter**
+### Responsibilities:
+- Allow meal plan ingredients to be viewed as a list
+
+### Collaborators:
+- MealPlan
+- Ingredient
+
+--
+## Class Name: **ShoppingListAdapter**
+### Responsibilities:
+- Allow shopping list to be viewed as a list
+
+### Collaborators:
+- Ingredient
+
+--
 ## Class Name: **MainBottomSheet**
 ### Responsibilities:
 - Allow users to quick add recipes, meal plans, and ingredients
