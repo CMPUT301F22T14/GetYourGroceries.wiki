@@ -233,7 +233,7 @@
 - Ali:
     - 
 - Mira:
-    - 
+    - Splash Screen
 
 ***
 
@@ -270,4 +270,7 @@
 - Ali:
     - 
 - Mira:
+    - Main Screen
+    - Animations on Splash screen and Main page functionality.
+    - Quick Add
     - 
