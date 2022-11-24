@@ -1,26 +1,31 @@
 ## Class Name: **RecipeStorage**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Create an object to represent a list of stored recipes.
 
 ### Collaborators:
-- INSERT TEXT HERE
+- RecipeAdapter
+- Recipe
 
 ---
 ## Class Name: **MealPlanStorage**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Create an object to represent a list of stored meal plans.
 
 ### Collaborators:
-- INSERT TEXT HERE
+- MealPlanAdapter
+- StoredIngredient
+- MealPlan
 
 ---
 
 ## Class Name: **MealPlanDay**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Handle adding recipes
+- Handles the deletion of recipes and ingredients 
 
 ### Collaborators:
-- INSERT TEXT HERE
+- Recipe
+- Ingredient
 
 ---
 ## Class Name: **DayIngredientListAdapter**
