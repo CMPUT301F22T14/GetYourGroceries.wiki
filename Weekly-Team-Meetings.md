@@ -228,7 +228,8 @@
 - Rupin:
     - 
 - Kush:
-    - 
+    - Intent tests for ingredient user stories.
+    - Cleaned up the code base.
 - Ali:
     - 
 - Mira:
@@ -262,7 +263,8 @@
 - Rupin:
     - 
 - Kush:
-    - 
+    - Unit tests for meal plan and meal plan days.
+    - Added error checking for adding ingredients to recipes.
 - Ali:
     - 
 - Mira:
