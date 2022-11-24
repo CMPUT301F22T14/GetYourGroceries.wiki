@@ -1,3 +1,21 @@
+## Class Name: **MainBottomSheet**
+### Responsibilities:
+- Allow users to quick add recipes, meal plans, and ingredients
+
+### Collaborators:
+- RecipeChangeHandlerFragment
+- MealPlanChangeHandlerFragment
+- IngredientChangeHandlerFragment
+
+--
+## Class Name: **AddIngredientRecipeFragment**
+### Responsibilities:
+- allow users to add ingredients to a recipe
+
+### Collaborators:
+- Recipe
+- Ingredients
+--
 ## Class Name: **RecipeIngredientAdapter**
 ### Responsibilities:
 - Allow recipe ingredients to be viewed in a list
