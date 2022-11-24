@@ -1,3 +1,35 @@
+
+## Class Name: **MealPlanChangeHandlerFragment**
+### Responsibilities:
+- Create the view to edit or add meal plans.
+- Create individual days for each meal plan is planning for.
+- Allow users to insert relevant and necessary information.
+- Error checking for user input.
+
+### Collaborators:
+- MealPlan
+- MealPlanStorage
+- MealPlanDay 
+- MealPlanDB
+- MealPlanAdapter
+- MealIngredientStorageAdapter
+---
+## Class Name: **MealPlanAdapter**
+### Responsibilities:
+- Allow meal plans to be viewed in a list
+
+### Collaborators:
+- MealPlan
+
+---
+## Class Name: **SplashActivity**
+### Responsibilities:
+- First screen users see with animations and introduction to app logo
+
+### Collaborators:
+- MainActivity
+
+---
 ## Class Name: **IngredientStorageAdapter**
 ### Responsibilities:
 - Allow ingredients to be viewed in a list.
