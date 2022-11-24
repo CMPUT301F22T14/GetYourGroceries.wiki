@@ -233,6 +233,7 @@
 - Ali:
     - 
 - Mira:
+    - Logo Creation
     - Splash Screen
 
 ***
