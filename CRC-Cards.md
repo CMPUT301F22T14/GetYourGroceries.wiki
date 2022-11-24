@@ -1,4 +1,12 @@
+## Class Name: **RecipeIngredientAdapter**
+### Responsibilities:
+- Allow recipe ingredients to be viewed in a list
 
+### Collaborators:
+- Recipe
+- Ingredients
+
+---
 ## Class Name: **MealPlanChangeHandlerFragment**
 ### Responsibilities:
 - Create the view to edit or add meal plans.
