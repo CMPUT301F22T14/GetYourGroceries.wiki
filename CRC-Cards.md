@@ -1,4 +1,52 @@
---
+## Class Name: **RecipeStorage**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
+## Class Name: **MealPlanStorage**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
+
+## Class Name: **MealPlanDay**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
+## Class Name: **DayIngredientListAdapter**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
+## Class Name: **DayListAdapter**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
+## Class Name: **DayRecipeListAdapter**
+### Responsibilities:
+- INSERT TEXT HERE
+
+### Collaborators:
+- INSERT TEXT HERE
+
+---
 ## Class Name: **MealPlanDB**
 ### Responsibilities:
 - INSERT TEXT HERE
@@ -6,9 +54,7 @@
 ### Collaborators:
 - INSERT TEXT HERE
 
---
-
---
+---
 ## Class Name: **MealIngredientStorageAdapter**
 ### Responsibilities:
 - Allow meal plan ingredients to be viewed as a list
@@ -17,7 +63,7 @@
 - MealPlan
 - Ingredient
 
---
+---
 ## Class Name: **ShoppingListAdapter**
 ### Responsibilities:
 - Allow shopping list to be viewed as a list
@@ -25,7 +71,7 @@
 ### Collaborators:
 - Ingredient
 
---
+---
 ## Class Name: **MainBottomSheet**
 ### Responsibilities:
 - Allow users to quick add recipes, meal plans, and ingredients
@@ -35,7 +81,7 @@
 - MealPlanChangeHandlerFragment
 - IngredientChangeHandlerFragment
 
---
+---
 ## Class Name: **AddIngredientRecipeFragment**
 ### Responsibilities:
 - allow users to add ingredients to a recipe
@@ -43,7 +89,7 @@
 ### Collaborators:
 - Recipe
 - Ingredients
---
+---
 ## Class Name: **RecipeIngredientAdapter**
 ### Responsibilities:
 - Allow recipe ingredients to be viewed in a list
