@@ -251,6 +251,8 @@
 - Implemented Meal Plan add/list view
 - Home page started
 - Splash screen created
+- Fixed bugs.
+- Added unit tests for meal plan.
 
 ### What To Do For Next Week
 - 
