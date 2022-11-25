@@ -1,19 +1,25 @@
 ## Class Name: **RecipeStorage**
 ### Responsibilities:
-- Create an object to represent a list of stored recipes.
+- Follows the Singleton Design Pattern
+- Encapsulates the RecipeDB class
+- Allows access to adding, editing, deleting, and accessing all Recipes in the database
+
 
 ### Collaborators:
 - RecipeAdapter
 - Recipe
+- RecipeDB
 
 ---
 ## Class Name: **MealPlanStorage**
 ### Responsibilities:
-- Create an object to represent a list of stored meal plans.
+- Follows the Singleton Design Pattern
+- Encapsulates the MealPlanDB class
+- Allows access to adding, editing, deleting, and accessing all Meal Plans in the database
 
 ### Collaborators:
 - MealPlanAdapter
-- StoredIngredient
+- MealPlanDB
 - MealPlan
 
 ---
@@ -33,7 +39,7 @@
 - Allow ingredients to be viewed as a list for each day
 
 ### Collaborators:
-- Ingredients
+- Ingredient
 
 ---
 ## Class Name: **DayListAdapter**
@@ -54,10 +60,16 @@
 ---
 ## Class Name: **MealPlanDB**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Initialize the firebase instance.
+- Initialize the meal plan collection.
+- Listen for changes in the data.
+- Add meal plans to the database.
+- Update existing meal plans in the database.
+- Delete meal plans from the database.
 
 ### Collaborators:
-- INSERT TEXT HERE
+- MealPlanStorage
+- MealPlan
 
 ---
 ## Class Name: **MealIngredientStorageAdapter**
@@ -66,7 +78,7 @@
 
 ### Collaborators:
 - MealPlan
-- Ingredient
+- StoredIngredient
 
 ---
 ## Class Name: **ShoppingListAdapter**
@@ -89,19 +101,22 @@
 ---
 ## Class Name: **AddIngredientRecipeFragment**
 ### Responsibilities:
-- allow users to add ingredients to a recipe
+- Allow users to add/edit ingredients to a recipe
 
 ### Collaborators:
-- Recipe
-- Ingredients
+- OnFragmentInteractionListener
+- DayListAdapter
+- DayIngredientListAdapter
+- Ingredient
+
 ---
+
 ## Class Name: **RecipeIngredientAdapter**
 ### Responsibilities:
 - Allow recipe ingredients to be viewed in a list
 
 ### Collaborators:
-- Recipe
-- Ingredients
+- Ingredient
 
 ---
 ## Class Name: **MealPlanChangeHandlerFragment**
@@ -113,9 +128,9 @@
 
 ### Collaborators:
 - MealPlan
+- DayListAdapter
 - MealPlanStorage
 - MealPlanDay 
-- MealPlanDB
 - MealPlanAdapter
 - MealIngredientStorageAdapter
 ---
@@ -141,7 +156,6 @@
 
 ### Collaborators:
 - StoredIngredient
-- IngredientStorage
 
 ---
 ## Class Name: **RecipeAdapter**
@@ -181,21 +195,22 @@
 ---
 ## Class Name: **Ingredient**
 ### Responsibilities:
-- Model an ingredient.
-- Have an associated description, cost, amount, and category.
+- Model an ingredient
+- Have an associated description, cost, amount, and category
 
 ### Collaborators:
-- StoredIngredient
-- IngredientDB
+- N/A
 
 ---
 ## Class Name: **IngredientStorage**
 ### Responsibilities:
-- Create an object to represent a list of stored ingredients.
+- Follows the Singleton Design Pattern
+- Encapsulates the IngredientDB class
+- Allows access to adding, editing, deleting, and accessing all Stored Ingredients in the database
 
 ### Collaborators:
 - StoredIngredient
-- IngredientStorageAdapter
+- IngredientDB
 
 ---
 ## Class Name: **StoredIngredient**
@@ -205,8 +220,6 @@
 
 ### Collaborators:
 - Ingredient
-- IngredientStorage
-- IngredientStorageAdapter
 
 ---
 ## Class Name: **Recipe**
@@ -217,8 +230,7 @@
 - Add, update, or delete ingredients.
 
 ### Collaborators:
-- Ingredients
-- RecipeDB
+- Ingredient
 
 ---
 ## Class Name: **ShoppingList**
@@ -236,25 +248,19 @@
 ## Class Name: **MealPlan**
 ### Responsibilities:
 - Represent a schedule of meals.
-- Add, update, and delete recipes from the meal plan.
-- Show the meal plan by day or week.
+- Add, update, and delete ∂ays from the meal plan.
 
 ### Collaborators:
-- Recipe
+- MealPlanDay
 
 ---
 ## Class Name: **HomeScreenFragment**
 ### Responsibilities:
-- Create the view for the home screen.
-- Show at-a-glance information.
 - Allow quick-add options for ingredients, recipes, shopping lists, and meal plans.
+- Animation introduction
 
 ### Collaborators:
-- Ingredient
-- Recipe
-- Stored Ingredient
-- ShoppingList
-- MealPlan
+- MainBottomSheet
 
 ---
 ## Class Name: **IngredientChangeHandlerFragment**
@@ -266,8 +272,7 @@
 ### Collaborators:
 - Ingredient
 - StoredIngredient
-- IngredientListFragment
-- IngredientDB
+- IngredientStorage
 
 ---
 ## Class Name: **IngredientListFragment**
@@ -280,70 +285,71 @@
 ### Collaborators:
 - Ingredient
 - StoredIngredient
-- IngredientDB
+- IngredientStorage
 - IngredientChangeHandlerFragment
 
 ---
 ## Class Name: **MealPlansFragment**
 ### Responsibilities:
-- Create the view for the meal plans screen.
-- Have different view options (daily, weekly).
+- View for the seeing all meal plans.
+- Add new meal plans
 - Select and edit meal plans.
 - Delete meal plans.
 
 ### Collaborators:
-- MealPlans
-- Recipes
+- MealPlan
+- MealPlanStorage
+- MealPlanAdapter
 
 ---
 ## Class Name: **RecipeChangeHandlerFragment**
 ### Responsibilities:
 - Create the view to edit and add recipes.
 - Allow users to insert relevant and necessary information.
-- Allow users to add and delete ingredients.
+- Allow users to add, edit, and delete ingredients.
 - Error checking for user input.
 
 ### Collaborators:
 - Recipe
 - Ingredient
-- StoredIngredient
-- RecipeDB
+- RecipeStorage
 - RecipeListFragment
+- RecipeIngredientAdapter
+- AddIngredientRecipeFragment
 
 ---
 ## Class Name: **RecipeListFragment**
 ### Responsibilities:
 - Show the list of all recipes.
-- Allow users to delete recipes.
+- Allow users to delete recipes by long pressing a recipe.
 - Have various sorting options for the list.
-- Allow users to add or edit recipes.
+- Allow users to add new or edit existing recipes.
 
 ### Collaborators:
 - Recipe
-- RecipeDB
+- RecipeStorage
 - RecipeChangeHandlerFragment
 
 ---
 ## Class Name: **ShoppingListFragment**
 ### Responsibilities:
 - Show the user's shopping list.
-- Allow users to delete ingredients.
 - Have various sorting options for the list.
-- Allow users to add ingredients.
+- Generates needed ingredients based on meal plan ingredient storage
+- Allows users to collect ingredients as they get them
 
 ### Collaborators:
 - Ingredient
 - StoredIngredient
 - IngredientDB
 - IngredientChangeHandlerFragment
-- Recipe
-- RecipeDB
 
 ---
 ## Class Name: **MainActivity**
 ### Responsibilities:
 - Initialize and start the app.
 - Add the navigation bar.
+- Sets up the Ingredient, Recipe, and Meal Plan Storage Singletons
 - Start the home screen fragment.
 
 ### Collaborators:
@@ -352,6 +358,7 @@
 - RecipeListFragment
 - MealPlansFragment
 - ShoppingListFragment
+- BottomNavigationView
 
 ---
 ## Class Name: **MyAppGlideModule**
@@ -359,6 +366,6 @@
 - Register FirebaseImageLoader to handle StorageReference.
 
 ### Collaborators:
-- 
+- N/A
 
 ---
