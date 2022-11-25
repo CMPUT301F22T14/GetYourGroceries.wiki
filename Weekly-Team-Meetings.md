@@ -231,7 +231,7 @@
     - Intent tests for ingredient user stories.
     - Cleaned up the code base.
 - Ali:
-    - 
+    - Refactor UI to use material UI
 - Mira:
     - Logo Creation
     - Splash Screen
@@ -256,11 +256,20 @@
 - Added unit tests for meal plan.
 
 ### What To Do For Next Week
-- 
+- Finish meal plan and shopping list user stories
+- Complete UML and CRC cards
+- Complete Intent Testing
+- Clean up code(complete java doc, fix formatting, remove unused imports, etc)
+- Plan Demo
+- Do demo
 
 ### Contributions
 - Jack: 
-    - 
+    - Quick Add update
+    - Figma story boarding
+    - Refactor Ingredient and Recipe UI tests based on UI updates and Storage classes
+    - Update UML and CRC cards
+    - Refactor UI to use material UI
 - Ryder:
     - 
 - Rupin:
