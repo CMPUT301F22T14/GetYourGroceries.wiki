@@ -30,26 +30,26 @@
 ---
 ## Class Name: **DayIngredientListAdapter**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Allow ingredients to be viewed as a list for each day
 
 ### Collaborators:
-- INSERT TEXT HERE
+- Ingredients
 
 ---
 ## Class Name: **DayListAdapter**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Allow days for each meal plan to be viewed as a list
 
 ### Collaborators:
-- INSERT TEXT HERE
+- MealPlanDay
 
 ---
 ## Class Name: **DayRecipeListAdapter**
 ### Responsibilities:
-- INSERT TEXT HERE
+- Allow users to view recipes for a specific day that has a meal plan 
 
 ### Collaborators:
-- INSERT TEXT HERE
+- Recipe
 
 ---
 ## Class Name: **MealPlanDB**
