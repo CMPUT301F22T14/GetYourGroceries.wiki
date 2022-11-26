@@ -1,6 +1,54 @@
 ## Invite Link
 https://www.figma.com/file/ytVfophffJsfFzSKEJYHhN/Wireframe?node-id=0%3A1
 # Project Part 4(Updated from project part 3)
+## Mockups
+### Home
+![Home Mockup](https://user-images.githubusercontent.com/62918090/204099363-9cf3d7a3-2b27-4880-bde7-3851835921ca.png)
+
+---
+
+### Ingredients
+![Ingredients Mockup](https://user-images.githubusercontent.com/62918090/204099378-5af06dea-9871-46f5-ab0a-02e4cd6b390b.png)
+
+---
+
+### Recipes
+![Recipes Mockup](https://user-images.githubusercontent.com/62918090/204099395-9ae1fd3a-eb6f-4f09-ab34-d6c318f6cd04.png)
+
+---
+
+### Meal Plans
+![Meal Plans Mockup](https://user-images.githubusercontent.com/62918090/204099407-c5432615-c32a-47cf-801a-1137c71ec613.png)
+
+---
+
+### Shopping List
+![Shopping List Mockup](https://user-images.githubusercontent.com/62918090/204099423-92e6d8df-77bf-448f-9629-50cda7f2ca5a.png)
+
+---
+
+## Story Boards
+### Ingredient Storage
+![Ingredient Storage 1](https://user-images.githubusercontent.com/62918090/204099815-5c0a1500-d1f6-4e73-85eb-eb71093b60d5.png)
+![Ingredient Storage 2](https://user-images.githubusercontent.com/62918090/204099817-9add32e3-9af9-49ad-a966-1c067e4fbbae.png)
+
+---
+
+### Recipe Storage
+![Recipe Storage 1](https://user-images.githubusercontent.com/62918090/204099823-b8c54d60-9f5e-40f8-b2b8-f54b05ee93d3.png)
+![Recipe Storage 2](https://user-images.githubusercontent.com/62918090/204099821-230e73da-2c1d-42f8-87cf-c076c67d86e3.png)
+![Recipe Storage 3](https://user-images.githubusercontent.com/62918090/204099822-3399d5fc-02c8-4ec3-b962-aec341e9ad4a.png)
+
+---
+
+### Meal Plan Storage
+![Meal Plan Storage](https://user-images.githubusercontent.com/62918090/204099852-5c438352-2e04-4561-991c-66d424086ece.png)
+
+---
+
+### Shopping List
+![Shopping List 1](https://user-images.githubusercontent.com/62918090/204099867-03d8ecc4-28f4-49ae-b685-521936ec8098.png)
+![Shopping List 2](https://user-images.githubusercontent.com/62918090/204099870-9096a636-cc02-4250-bff4-d9dee8767626.png)
 
 ---
 
