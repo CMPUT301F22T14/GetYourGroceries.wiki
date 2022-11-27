@@ -287,6 +287,6 @@
 - Mira:
     - Main Screen
     - Animations on Splash screen and Main page functionality.
-    - Quick Add Feature 
+    - Implement Quick Add Feature 
     - Update UML Diagram and CRC Cards
     - Demo Presentation
