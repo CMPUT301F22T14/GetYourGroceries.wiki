@@ -236,7 +236,9 @@
 - Mira:
     - Logo Creation
     - Splash Screen
+    - Main Screen Design
     - Animations to Main Screen and Splash Screen
+    
 
 ***
 
