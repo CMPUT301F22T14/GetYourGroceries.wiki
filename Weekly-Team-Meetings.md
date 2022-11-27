@@ -139,6 +139,7 @@
     - Ingredient List Adapter for Listview
 - Mira:
     - XML for View Recipe
+    - Logo Creation
  
 ***
 
