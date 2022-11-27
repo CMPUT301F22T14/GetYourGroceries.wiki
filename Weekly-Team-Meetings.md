@@ -193,7 +193,8 @@
     - general bug fixes
     - Added missing unit price from ingredient view
 - Mira:
-    - Delete Recipe
+    - Implement delete recipes functionality
+    - XML for View Recipes Update
     - Update the database for deleting recipe
 
 ***
@@ -235,6 +236,7 @@
 - Mira:
     - Logo Creation
     - Splash Screen
+    - Animations to Main Screen and Splash Screen
 
 ***
 
@@ -283,4 +285,6 @@
     - Main Screen
     - Animations on Splash screen and Main page functionality.
     - Quick Add
-    - 
+    - Update UML Diagram
+    - Update CRC Cards
+    - Demo Presentation
