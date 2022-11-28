@@ -275,6 +275,8 @@
     - Refactor Ingredient and Recipe UI tests based on UI updates and Storage classes
     - Update UML and CRC cards
     - Refactor UI to use material UI
+    - Implement Collecting ingredient
+    - Help on adding/editing/deleting ingredients in meal plans
 - Ryder:
     - 
 - Rupin:
