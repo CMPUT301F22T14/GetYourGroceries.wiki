@@ -226,7 +226,10 @@
     - Implement Meal Plan Storage and Meal Plan DB classes
     - Update Figma to be Material UI
 - Ryder:
-    - 
+    - Updated View Recipe page
+    - Cleaned up UI
+    - Started MealPlan home page.
+
 - Rupin:
     - Away this week
 - Kush:
@@ -278,7 +281,11 @@
     - Implement Collecting ingredient
     - Help on adding/editing/deleting ingredients in meal plans
 - Ryder:
-    - 
+    - Implemented sorting for Shopping List
+    - Created UI of Meal Plan home page
+    - Implemented add ingredients to meal plan
+    - Created MealPlan classes
+
 - Rupin:
     - Add Recipe to Meal Plan
     - Add photo to Recipe
