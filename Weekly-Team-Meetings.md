@@ -237,6 +237,10 @@
     - Cleaned up the code base.
 - Ali:
     - Refactor UI to use material UI
+    - helped implement adding new recipe to meal plan
+    - Started add/edit meal plan page
+    - Implemented adapters for the list of days in meal plan
+    - implemented entity classes for meal plans
 - Mira:
     - Logo Creation
     - Splash Screen
@@ -294,7 +298,12 @@
     - Unit tests for meal plan and meal plan days.
     - Added error checking for adding ingredients to recipes.
 - Ali:
-    - 
+    - Deleting functionality for meal plans
+    - Fixed bug where edits would apply even if edit pages were dismissed
+    - Made UI generally more consistent
+    - fixed bug of input validation for adding ingredients to meal plan/ recipe
+    - Fixed some issues where UI would go off page
+    - Implemented calculation of shopping list based off of meal plan
 - Mira:
     - Main Screen
     - Animations on Splash screen and Main page functionality.
