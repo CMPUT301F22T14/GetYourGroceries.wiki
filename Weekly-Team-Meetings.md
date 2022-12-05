@@ -310,3 +310,4 @@
     - Implement Quick Add Feature 
     - Update UML Diagram and CRC Cards
     - Demo Presentation
+    - Sorting for shopping list
